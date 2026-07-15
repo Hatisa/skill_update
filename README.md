@@ -1,4 +1,4 @@
-# CodeWhale Skill Upgrader v2.0
+# CodeWhale Skill Upgrader v1.0.0
 
 一键检查并升级 CodeWhale/Codewhale Skills 到 GitHub 最新版本。
 
